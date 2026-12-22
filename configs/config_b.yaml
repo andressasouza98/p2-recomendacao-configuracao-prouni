@@ -1,0 +1,10 @@
+name: "config_b_criativa"
+provider: "google"
+model: "gemini-3.5-flash-lite"
+prompt_version: "v1_base"
+generation_params:
+  temperature: 0.7
+  top_p: 0.95
+  max_output_tokens: 512
+output_format: "texto_livre"
+notes: "Variação controlada apenas em temperature (0.0 -> 0.7), mantendo os demais parâmetros constantes."

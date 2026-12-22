@@ -1,0 +1,10 @@
+name: "config_a_baseline"
+provider: "google"
+model: "gemini-3.5-flash-lite"
+prompt_version: "v1_base"
+generation_params:
+  temperature: 0.0
+  top_p: 0.95
+  max_output_tokens: 512
+output_format: "texto_livre"
+notes: "Linha de base conservadora/determinística para máxima precisão factual e consistência."
