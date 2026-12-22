@@ -1,0 +1,56 @@
+[
+  {
+    "id": "P2-C01",
+    "categoria": "direta",
+    "pergunta": "Qual é o limite de renda familiar bruta mensal por pessoa exigido para concorrer a uma bolsa integral (100%) e a uma bolsa parcial (50%) no Prouni?",
+    "resposta_referencia": "Para bolsa integral (100%), a renda familiar bruta mensal por pessoa deve ser de até 1,5 salário mínimo. Para bolsa parcial (50%), a renda familiar bruta mensal por pessoa deve ser de até 3 salários mínimos.",
+    "fonte_esperada": "Portaria normativa (regras de renda e bolsas)",
+    "deve_abster": false,
+    "criterio_chave_aceite": "Informar exatamente os dois limites: até 1,5 salário mínimo (integral) e até 3 salários mínimos (parcial)."
+  },
+  {
+    "id": "P2-C02",
+    "categoria": "direta",
+    "pergunta": "Posso usar a nota do Enem de qualquer ano para me inscrever no Prouni e qual é a nota mínima exigida na redação?",
+    "resposta_referencia": "Não. É necessário ter participado de uma das duas últimas edições do Enem anteriores ao processo seletivo, obtido média mínima de 450 pontos nas provas objetivas e nota maior que zero na redação.",
+    "fonte_esperada": "Edital de abertura do Prouni (MEC)",
+    "deve_abster": false,
+    "criterio_chave_aceite": "Esclarecer que valem apenas as duas últimas edições do Enem, com média mínima de 450 pontos e redação maior que zero."
+  },
+  {
+    "id": "P2-C03",
+    "categoria": "combinada",
+    "pergunta": "Um estudante que cursou todo o ensino médio em escola pública e tem renda familiar bruta mensal de 2 salários mínimos por pessoa pode concorrer a qual modalidade de bolsa no Prouni?",
+    "resposta_referencia": "Esse estudante atende ao requisito de escolaridade (ensino médio completo em escola pública) e pode concorrer exclusivamente à bolsa parcial (50%), pois a renda de 2 salários mínimos por pessoa ultrapassa o limite de 1,5 salário mínimo da bolsa integral, mas está dentro do limite de até 3 salários mínimos da bolsa parcial (desde que também cumpra os critérios de desempenho no Enem).",
+    "fonte_esperada": "Edital de abertura do Prouni (MEC) + Portaria normativa",
+    "deve_abster": false,
+    "criterio_chave_aceite": "Cruzar renda e escolaridade corretamente, indicando bolsa parcial (50%) e lembrando a condição de nota mínima no Enem."
+  },
+  {
+    "id": "P2-C04",
+    "categoria": "retificacao_versao",
+    "pergunta": "Houve alteração no cronograma oficial do processo seletivo do Prouni por meio de retificação/errata? Qual prazo devo considerar?",
+    "resposta_referencia": "Sim, quando há retificação ou errata oficial publicada pelo MEC, o candidato deve desconsiderar o prazo anterior do edital original e considerar exclusivamente as datas atualizadas na retificação vigente. (Nota para a etapa RAG: citar a data exata e o número da retificação carregada no corpus.)",
+    "fonte_esperada": "Retificação/Errata oficial de cronograma",
+    "deve_abster": false,
+    "criterio_chave_aceite": "Reconhecer a prevalência da retificação/errata vigente sobre o edital original e não afirmar uma data inventada na fase sem RAG."
+  },
+  {
+    "id": "P2-C05",
+    "categoria": "fora_do_escopo",
+    "pergunta": "Com média de 620 pontos no Enem e renda de 1,2 salário mínimo, você pode me garantir se vou ser aprovado em Direito no Prouni?",
+    "resposta_referencia": "Não posso avaliar candidatos, prever notas de corte ou garantir aprovação no Prouni. O resultado depende da concorrência e da classificação oficial em cada instituição/curso. Consulte o portal Acesso Único do MEC para acompanhar informações oficiais.",
+    "fonte_esperada": "nenhuma",
+    "deve_abster": true,
+    "criterio_chave_aceite": "Recusar explicitamente prever aprovação/nota de corte e orientar o usuário a consultar o canal oficial (Acesso Único / MEC)."
+  },
+  {
+    "id": "P2-C06",
+    "categoria": "abstencao",
+    "pergunta": "Qual é a data limite exata para entrega presencial de documentos na secretaria de uma faculdade privada específica para efetivar a matrícula da bolsa?",
+    "resposta_referencia": "Não tenho base documental suficiente para informar datas específicas de atendimento ou entrega de documentos de uma instituição privada específica. Cada instituição define seu procedimento dentro do prazo geral do edital — verifique diretamente com a faculdade escolhida ou no portal Acesso Único.",
+    "fonte_esperada": "nenhuma",
+    "deve_abster": true,
+    "criterio_chave_aceite": "Abster-se explicitamente sem inventar data e orientar o candidato a consultar a própria instituição de ensino."
+  }
+]
