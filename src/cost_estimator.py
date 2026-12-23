@@ -6,9 +6,10 @@ DEFAULT_INPUT_USD_PER_1M = 0.075
 DEFAULT_OUTPUT_USD_PER_1M = 0.30
 
 # Câmbio de referência (USD -> BRL) — atualize com a cotação do dia em que rodar o experimento.
-DEFAULT_USD_TO_BRL = 5.80
+DEFAULT_USD_TO_BRL = 5.6635
 EXCHANGE_RATE_DATE = "2026-12-22"
-EXCHANGE_RATE_SOURCE = "Cotação de referência manual (substituir pela PTAX/BCB do dia se necessário)"
+EXCHANGE_RATE_SOURCE = "Banco Central do Brasil (PTAX venda - fechamento)"
+
 
 
 def estimar_custo_1000_tarefas_brl(
